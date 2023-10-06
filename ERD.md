@@ -7,7 +7,7 @@
 <img width="666" alt="image" src="https://github.com/f-lab-edu/givemeticon/assets/92037996/6c095667-4f6f-48ea-a376-e378bf21b82f">
 
 ### v2
-<img width="926" alt="image" src="https://github.com/f-lab-edu/givemeticon/assets/92037996/fee823c9-2d7b-4d3a-af59-77f84fe15992">
+<img width="747" alt="image" src="https://github.com/f-lab-edu/givemeticon/assets/92037996/9190e6a6-8d4d-496a-a9ec-4d489bfbe0c4">
 
 v1에서 v2로 바꾼 이유는 다음과 같습니다.
 -  **items와 item_details 분리**
