@@ -1,0 +1,23 @@
+# Home
+
+## 📚 Project Info
+  * [Usecase](https://github.com/f-lab-edu/givemeticon/wiki/Usecase)
+  * [ERD](https://github.com/f-lab-edu/givemeticon/wiki/ERD)
+  * [빌드 도구](https://github.com/f-lab-edu/givemeticon/wiki/%EB%B9%8C%EB%93%9C-%EB%8F%84%EA%B5%AC)
+  * [프로젝트를 위한 컨벤션 & 규칙](https://github.com/f-lab-edu/givemeticon/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EA%B7%9C%EC%B9%99)</li>
+
+## 🛠 Issue
+
+* CI/CD 구축하기
+* Spring Security 없이 OAuth 로그인 구현하기
+* mybatis에 insert 하면 1이 나오는 이유
+* 메일 전송 기능 동기에서 비동기로 전환하기
+* 좋아요 기능 구현을 하나의 메서드(토글 방식)에서 두 개의 메서드로 분리하기
+
+## 🤔 프로젝트를 진행하며 겪은 고민
+
+* 데이터 엑세스 계층 중 Mapper와 Repository 중 어떤 것을 사용해야 하는가?
+* 여러 도메인 간 결합을 낮추기 위해 어떻게 해야할까?
+* 외부 API와 통신할 때 어떤 기술을 적용할 것인가?
+* 효과적인 판매 시스템 설계: Service, Facade 및 Validator의 역할 및 상호작용
+* API 응답을 위한 ResponseDto 생성자를 어디에 두어야 할까?
