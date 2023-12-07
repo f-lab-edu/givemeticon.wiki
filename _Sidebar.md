@@ -8,7 +8,7 @@
 
 ## 🛠 Issue
 
-* CI/CD 구축하기
+* [CI/CD 구축하기](https://github.com/f-lab-edu/givemeticon/wiki/CI-CD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 * Spring Security 없이 OAuth 로그인 구현하기
 * mybatis에 insert 하면 1이 나오는 이유
 * 메일 전송 기능 동기에서 비동기로 전환하기
