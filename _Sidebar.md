@@ -19,3 +19,4 @@
 * 효과적인 판매 시스템 설계: Service, Facade 및 Validator의 역할 및 상호작용
 * API 응답을 위한 ResponseDto 생성자를 어디에 두어야 할까?
 * 예외 처리를 서비스 레이어에서 해야할까? Facade 레이어에서 해야할까?
+* 데이터 액세스 계층으로 Repository, Mapper 어떤 것을 사용할까?
