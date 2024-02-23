@@ -14,7 +14,7 @@ Java 17, Spring Boot 3.2x, IntelliJ, Gradle, MyBatis, MySQL, Redis, Docker, NCP
 
 ## 🤔 프로젝트를 진행하며 겪은 고민﹒배운점
 
-* 데이터 액세스 계층으로 Repository, Mapper 어떤 것을 사용할까?
+* [데이터 액세스 계층으로 Repository, Mapper 어떤 것을 사용할까?](https://velog.io/@wlsgur1533/Mapper-vs-Repository-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%97%91%EC%84%B8%EC%8A%A4-%EA%B3%84%EC%B8%B5-%EB%B9%84%EA%B5%90)
 * [CI/CD 구축하기](https://github.com/f-lab-edu/givemeticon/wiki/CI-CD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 * [Spring Security 없이 OAuth 로그인 구현하기](https://github.com/f-lab-edu/givemeticon/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [외부 API와 통신할 때 어떤 기술을 적용할 것인가?](https://velog.io/@wlsgur1533/RestTemplate-WebClient-FeignClient-%EB%A5%BC-%EB%B9%84%EA%B5%90-OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%98%88%EC%8B%9C%EB%A1%9C)
