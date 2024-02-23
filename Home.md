@@ -2,6 +2,10 @@
 
 Givemeticon 프로젝트에 대한 스토리를 담은 Wiki 입니다. 😀
 
+✅ 사용 기술 및 개발 환경
+
+Java 17, Spring Boot 3.2x, IntelliJ, Gradle, MyBatis, MySQL, Redis, Docker, NCP
+
 ## 📚 Project Info
   * [Usecase](https://github.com/f-lab-edu/givemeticon/wiki/Usecase)
   * [ERD](https://github.com/f-lab-edu/givemeticon/wiki/ERD)
